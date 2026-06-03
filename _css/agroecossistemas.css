@@ -1,0 +1,139 @@
+.hero {
+    h2 {
+        font-size: clamp(1.875rem, 0.8125rem + 5.3125cqi, 4rem);
+    }
+
+    p {
+        max-width: 70rem;
+    }
+}
+
+.main {
+    padding-bottom: 6rem;
+}
+
+.termo {
+    display: block;
+    margin-bottom: .25rem;
+    font-weight: bold;
+}
+
+hr {
+    border: none;
+    border-top: 2px dashed black;
+    margin-block: 3.5rem 2.5rem;
+    width: min(100% - 90px, 800px);
+    margin-inline: auto;
+}
+
+.agroecological-practices {
+    text-align: center;
+
+    &>h2 {
+        font-size: clamp(1.8rem, 1.436rem + 1.818vw, 2.8rem);
+        margin-block: 2.5rem 1rem;
+    }
+
+    &>h3 {
+        color: grey;
+        text-transform: uppercase;
+        letter-spacing: 0.03rem;
+        font-size: clamp(1.0625rem, 0.7813rem + 1.4063vw, 1.625rem);
+        margin-bottom: 3rem;
+    }
+}
+
+.agroecological-practices .wrapper {
+    display: grid;
+    gap: 1rem;
+
+    & .card {
+        padding: 2rem .5rem 1rem 0rem;
+        background-color: #f2e6d3;
+        display: grid;
+        grid-template-columns: .5fr 1fr;
+        text-align: left;
+        gap: 0rem;
+        border-radius: 10px;
+        align-items: end;
+
+        * {
+            grid-column: 2/-1;
+        }
+
+        & img {
+            grid-column: 1/2;
+            grid-row: 1/7;
+            display: block;
+            align-self: start;
+            width: 80%;
+            margin-top: 1rem;
+        }
+
+        h2 {
+            font-size: clamp(1.25rem, 0.625rem + 3.125cqi, 2.5rem);
+            font-size: clamp(1.25rem, 0.625rem + 3.125vw, 2.5rem);
+            align-self: start;
+            margin-bottom: .5rem;
+
+        }
+
+        p {
+            hyphens: auto;
+            padding-right: 2rem;
+        }
+
+        p:has(+ p) {
+            margin-bottom: 1.5rem;
+        }
+
+        p:has(+ p) :is(a, .bibliography) {
+            margin-bottom: 0.5rem;
+        }
+
+        :is(.bibliography, a) {
+            color: var(--cor-verde-600);
+            margin-block: .5rem 1.5rem;
+            display: block;
+            padding-left: 0.8rem;
+            text-decoration: none;
+
+            &:hover {
+                color: var(--cor-laranja-01);
+                text-decoration: underline;
+            }
+        }
+
+        :is(a, .bibliography):has(+ p) {
+            margin-bottom: 1.5rem;
+        }
+
+        a.bibliography:has(+ a.bibliography) {
+            margin-bottom: 0rem;
+        }
+    }
+}
+
+@media (max-width: 630px) {
+    .agroecological-practices .wrapper {
+        .card {
+            padding: 2rem 1rem 1rem 1rem;
+
+            :is(h2, p, a) {
+                grid-column: 1/-1;
+            }
+
+            p {
+                padding-right: 0;
+            }
+
+            img {
+                grid-column: 1/-1;
+                width: min(70%, 200px);
+                margin-bottom: 1rem;
+                margin-inline: auto;
+                margin-block: 0rem 2.5rem;
+            }
+        }
+    }
+}

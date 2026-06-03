@@ -1,0 +1,43 @@
+.hero {
+    img {
+        width: min(75%, 280px);
+        padding: .5rem;
+    }
+}
+
+.main {
+    display: block;
+    margin-top: 2rem;
+    text-align: center;
+    margin-inline: auto;
+}
+
+
+.main {
+    text-align: left;
+
+    >div {
+        margin-block: 2rem;
+    }
+
+    * {
+        padding-block: .5rem;
+    }
+
+    h2 {
+        font-size: 30px;
+        margin-bottom: 0.5rem;
+        padding-bottom: 0.5rem;
+    }
+
+    p {
+        font-size: 20px;
+
+    }
+
+    img {
+        display: inline;
+        padding: 2rem;
+        border: 1px solid;
+    }
+}

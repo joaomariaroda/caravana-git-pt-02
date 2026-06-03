@@ -1,0 +1,63 @@
+.hero p {
+	width: min(100% - 30px, 65ch);
+	max-width: revert;
+}
+
+/* .page .hero a {
+	padding-right: .3rem;
+} */
+
+.hero p .acronym {
+	letter-spacing: 0.06rem;
+}
+
+/* .page .hero :is(a, a>span) {
+	color: inherit;
+} */
+
+.main {
+	padding-bottom: 8rem;
+
+	>section>h2 {
+		font-size: clamp(2.1875rem, 1.6193rem + 2.8409cqi, 3.75rem);
+		margin-block: 3rem;
+	}
+}
+
+.main .objectives>h2 {
+	margin-block: 5rem 3rem;
+	/* color: red; */
+}
+
+
+.wrapper {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(90%, 300px), 1fr));
+	gap: 1rem;
+}
+
+.card {
+	/* border: 1px solid black; */
+	border-radius: 15px;
+	padding: 1rem;
+	container-type: inline-size;
+	background: var(--cor-brancoSujo-600);
+
+	img {
+		width: min(50%, 100px);
+		margin-bottom: clamp(0rem, -0.5455rem + 2.7273vw, 1.5rem);
+	}
+
+	h2 {
+		font-size: clamp(30px, 9.5cqi + .1em, 65px);
+		margin-bottom: 1rem;
+	}
+
+	p {
+		text-wrap: revert;
+		margin-bottom: 1em;
+		font-size: clamp(20px, 5cqi + 0.1rem, 30px);
+		/* padding-inline: 1rem; */
+		hyphens: auto;
+	}
+}

@@ -1,0 +1,18 @@
+.hero {
+    h2 {
+        font-size: clamp(2.25rem, 1.6136rem + 3.1818vw, 4rem);
+    }
+}
+
+.main {
+    p:first-child {
+        margin-bottom: clamp(3rem, 2.6364rem + 1.8182vw, 4rem);
+    }
+}
+
+.texto-no-final {
+    p {
+        padding-inline: clamp(0rem, -1.0227rem + 5.1136vw, 2.8125rem);
+        margin-inline: auto;
+    }
+}

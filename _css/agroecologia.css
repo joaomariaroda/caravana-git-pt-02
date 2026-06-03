@@ -1,0 +1,63 @@
+/* .main {
+	width: min(100% - 30px, 960px);
+	background-color: lightgrey;
+	margin-inline: auto;
+
+	:is(a, a span) {
+		color: var(--cor-hero-link);
+		text-decoration-thickness: 2px;
+
+		&:hover {
+			color: var(--cor-hero-link-hover);
+		}
+	}
+
+	a {
+		margin-right: .1em;
+		display: inline-block;
+	}
+} */
+
+.hero {
+	h2 {
+		font-size: clamp(2.625rem, 1.9375rem + 3.4375cqi, 4rem);
+	}
+}
+
+.wrapper.links-external-entities {
+	display: flex;
+	gap: clamp(2rem, 1.3636rem + 3.1818vw, 3.75rem);
+	row-gap: 1rem;
+	justify-content: center;
+	flex-wrap: wrap;
+	padding-inline: 1rem;
+	margin-block: min(15vw, 5rem);
+
+	.card {
+		display: grid;
+		align-content: center;
+		justify-content: center;
+		border-radius: 50%;
+		padding: 3rem;
+		aspect-ratio: 1 / 1;
+		background-color: red;
+		background-image: url(/_img/various-01/pattern-01-oranje.png);
+
+		a {
+			font-size: clamp(25px, 4vw + 0.01rem, 420px);
+			text-align: center;
+			margin: 0;
+			padding: 0;
+			color: var(--cor-castanho);
+			text-decoration: none;
+
+			&:hover {
+				color: var(--cor-brancoSujo);
+			}
+		}
+	}
+}
+
+.main {
+	padding-bottom: clamp(2rem, 0.5rem + 7.5cqi, 5rem);
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Políticas Públicas</title>
+    <link rel="stylesheet" href="/_css/geral.css">
+    <link rel="stylesheet" href="/_css/politicas-publicas.css">
+    <script>document.addEventListener("DOMContentLoaded", function () { let e = document.getElementsByTagName("include"); for (var t = 0; t < e.length; t++) { let a = e[t]; n(e[t].attributes.src.value, function (e) { a.insertAdjacentHTML("afterend", e), a.remove() }) } function n(e, t) { fetch(e).then(e => e.text()).then(e => t(e)) } });</script>
+</head>
+
+<body>
+    <include src="/html-snippets/top-menu-bar.html"></include>
+    <div class="pt pagina politicas-publicas">
+        <div class="hero">
+            <img src="/_img/pages-icons/icon-bussola.png" alt="" />
+            <h2>Políticas Públicas</h2>
+            <p>A agroecologia está a ser reconhecida enquanto alternativa viável para garantir
+                a sustentabilidade dos sistemas alimentares, tendo sido mencionada em vários documentos
+                oficiais atuais, tanto a nível Europeu &ndash; Pacto Eco&shy;lógico Europeu, Estra&shy;tégia do Prado
+                ao Prato &ndash; como a nível nacional, com a sua inclusão na Visão Estra&shy;tégica para
+                o Plano de Recuperação Eco&shy;nó&shy;mica de Portugal 2020 &ndash; 2030. No&nbsp;entanto,
+                é apenas um começo. É&nbsp;necessário continuar a trabalhar no sentido de perceber
+                como o enfoque agroecológico deve ser incluído nas políticas públicas de forma
+                participadae inclusiva, para que a sua implementação vá
+                de encontro às necessidades dos territórios de e <span class="nowrap">das comunidades.</span></p>
+        </div>
+        <div class="main">
+            <div class="intro">
+                <p>Reunimos diversas pessoas em grupos focais com o intuito de analisar, discutir, propor e partilhar
+                    reflexões sobre políticas públicas relacionadas com agroecologia, em período de consulta pública.
+                    Para além de mobilizar, aproximar e fortalecer as comunidades agroecológicas em Portugal, promove
+                    uma
+                    governança participativa que deve contribuir para a consolidação das políticas públicas em relação à
+                    agroecologia a nível nacional <span class="nowrap">e Europeu.</span></p>
+            </div>
+            <div class="documents">
+                <h2>Documentos Originais e Análises</h2>
+
+                <div class="wrapper public-policies">
+                    <div class="card">
+                        <h2 class="title">Recuperação Económica de Portugal 2020&ndash;2030</h2>
+                        <p class="symbol">&#9997;</p>
+                        <ul>
+                            <li class="original"><a href="#">&#10061; Documento Original</a></li>
+                            <li class="analysis"><a href="#">&#10061; Análise Participativa</a></li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h2 class="title">Plano da Política Agrícola Comum 2023&ndash;2027</h2>
+                        <p class="symbol">&#9997;</p>
+                        <ul>
+                            <li class="original"><a href="#">&#10061; Documento Original</a></li>
+                            <li class="analysis"><a href="#">&#10061; Análise Participativa</a></li>
+                        </ul>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <include src="/html-snippets/footer.html"></include>
+
+
+    <script>
+        const glueWords = [
+            'a', 'o', 'e',
+            'à', 'às', 'o', 'é', 'és',
+            'os', 'as',
+            'um', 'uma', 'uns', 'umas',
+            'de', 'do', 'da', 'dos', 'das',
+            'em', 'no', 'na', 'nos', 'nas',
+            'ao', 'aos',
+            'por', 'pelo', 'pela', 'pelos', 'pelas',
+            'para'
+        ];
+
+        const re = new RegExp(
+            '(^|\\s)(' + glueWords.join('|') + ')(\\s+)',
+            'gi'
+        );
+
+        document.querySelectorAll('p').forEach(p => {
+            p.innerHTML = p.innerHTML.replace(
+                re,
+                '$1$2&nbsp;'
+            );
+        });
+    </script>
+</body>
+
+</html>

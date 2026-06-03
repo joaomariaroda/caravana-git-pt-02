@@ -1,0 +1,44 @@
+:root {
+    --fs-hero-titles: clamp(2.8125rem, 2.3807rem + 2.1591vw, 4rem);
+    --fs-hero-subtitles: 2.5rem;
+    --fs-hero-subtitles: 1.8rem;
+    --fs-hero-subtitles: clamp(1.8125rem, 1.5625rem + 1.25vw, 2.5rem);
+    ;
+}
+
+.hero {
+    background-color: var(--cor-bg-projetos);
+    background-color: var(--cor-amareloClaro);
+    text-align: center;
+    padding-inline: auto;
+
+    img {
+        width: min(75%, 300px);
+        background-color: var(--cor-brancoSujo);
+        padding: 1rem;
+        border-radius: 50%;
+        object-fit: scale-down;
+        aspect-ratio: 1/1;
+    }
+
+    h2 {
+        font-size: var(--fs-hero-titles);
+        margin-block: 1rem 1rem;
+        padding-inline: 1rem;
+    }
+
+    h3 {
+        font-size: var(--fs-hero-subtitles);
+        margin-bottom: clamp(0rem, -0.3636rem + 1.8182vw, 1rem);
+        padding-inline: 2rem;
+    }
+}
+
+.main {
+    padding-block: 3rem;
+
+    >div {
+        background-color: lightblue;
+        padding: 2rem;
+    }
+}

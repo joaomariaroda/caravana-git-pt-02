@@ -1,0 +1,50 @@
+.hero {
+    border-color: var(--cor-entities-fao);
+}
+
+.wrapper {
+    margin-block: 2rem;
+    margin-inline: auto;
+    /* width: min(100% - 1rem, 100rem); */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100% - 40px, 300px), 1fr));
+    gap: .25rem;
+
+    .card {
+        width: 100%;
+        border: 3px solid grey;
+        border-radius: 10px;
+        container-type: inline-size;
+        padding-bottom: 1.2rem;
+    }
+
+    img {
+        width: min(60%, 150px);
+        margin-block: 1rem 0;
+        border: 4px solid grey;
+        border-radius: 70%;
+    }
+
+    h2 {
+        color: #d85414;
+        font-size: 28px;
+        text-align: center;
+        margin-inline: auto;
+        margin-block: .8rem;
+        padding-inline: 1rem;
+    }
+
+    p {
+        font-size: 18px;
+        /* font-size: 24px; */
+        font-size: clamp(1.125rem, 0.7614rem + 1.8182cqi, 2.125rem);
+        margin-inline: auto;
+        width: calc(100% - 30px);
+        /* padding-inline: revert; */
+        hyphens: auto;
+    }
+}
+
+.main {
+    padding-bottom: 3rem;
+}

@@ -1,0 +1,125 @@
+.hero {
+	text-align: center;
+	margin-inline: auto;
+
+	img {
+		width: min(70%, 100px);
+	}
+}
+
+.main {
+	padding-bottom: 2rem 4rem;
+
+	.wrapper {
+		margin-block: 2rem;
+		display: grid;
+		gap: 1rem;
+	}
+
+	.wrapper {
+		.card {
+			display: grid;
+			grid-template-columns: 1fr 2fr;
+			border: 2px solid #6f8c6f;
+			padding: 1rem 2rem 3rem 1rem;
+			border-radius: 5px;
+			container-type: inline-size;
+
+			>* {
+				margin-bottom: 0.5rem;
+
+			}
+
+			>img {
+				grid-column: 1/2;
+				grid-row: span 5;
+				margin-inline: revert;
+				justify-self: start;
+				width: 80%;
+			}
+
+			>:not(img) {
+				grid-column: 2/3;
+			}
+
+			h2 {
+				font-size: 1.8rem;
+			}
+
+			.date {
+				font-size: 1.1rem;
+				margin-block: 1.5rem;
+				margin-left: .5rem;
+			}
+
+			.description {
+				font-size: 1.25rem;
+			}
+
+			.bibliography {
+				font-size: 1.1rem;
+				padding-left: .5rem;
+				margin-bottom: 2rem;
+				color: grey;
+				max-width: 50ch;
+			}
+
+			.readMore {
+				font-size: 1.25rem;
+				text-decoration: none;
+				color: black;
+
+				&:hover {
+					color: var(--cor-laranja-01);
+				}
+			}
+		}
+	}
+}
+
+@media(max-width:690px) {
+	.main {
+		padding-bottom: 2rem;
+
+		.wrapper {
+			.card {
+				grid-template-columns: 1fr;
+				padding-right: 1rem;
+				padding-bottom: 1rem;
+
+				:is(>img),
+				:not(img) {
+					grid-column: 1/2;
+				}
+
+				img {
+					width: max(40%, 150px);
+				}
+
+				h2 {
+					font-size: clamp(20px, 6cqi, 40px);
+					margin-block: 1rem 0;
+				}
+
+				.description {
+					font-size: clamp(17px, 5.2cqi, 25px);
+					margin-block: 0rem;
+				}
+
+				.date {
+					font-size: clamp(17px, 5.2cqi, 25px);
+					margin-block: 1rem;
+				}
+
+				.bibliography {
+					font-size: clamp(17px, 5.2cqi, 25px);
+					margin-block: 1rem;
+				}
+
+				.readMore {
+					font-size: clamp(17px, 5.2cqi, 25px);
+				}
+			}
+		}
+	}
+}

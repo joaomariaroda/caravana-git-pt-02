@@ -1,0 +1,89 @@
+:root {
+    --cor-team-filiation: grey;
+}
+
+:is(.page.equipa, .page.parceiros) .hero img {
+    width: min(35%, 160px);
+    margin-block: 1rem;
+    padding: 0;
+}
+
+.main {
+    padding-block: 4rem 6rem;
+}
+
+.wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(90%, 300px), 1fr));
+    gap: 1rem;
+
+    .card {
+        border: 1px solid grey;
+        border-radius: 15px;
+        padding: .5rem;
+        text-align: center;
+        hyphens: auto;
+        text-wrap: balance;
+        padding-bottom: 2rem;
+        container-type: inline-size;
+
+        >* {
+            width: min(95%, 50ch);
+            margin-inline: auto;
+        }
+
+        img {
+            width: min(70%, 30ch);
+            margin-block: 1rem 0;
+        }
+
+        .name {
+            font-size: clamp(30px, 9cqi + 0.01rem, 44px);
+            margin-block: 1.5rem 1rem;
+        }
+
+        .role {
+            font-size: clamp(22px, 7cqi + 0.01rem, 32px);
+            margin-block: 0 .5rem;
+
+        }
+
+        .filiation {
+            font-size: clamp(17px, 6cqi + 0.01rem, 27px);
+            color: var(--cor-team-filiation);
+            padding-inline: revert;
+        }
+    }
+}
+
+
+
+/*mentoras*/
+.page.mentoras .hero>p {
+    width: min(100% - 50px, 38ch);
+    hyphens: auto;
+    text-wrap: balance;
+    text-align: center;
+}
+
+/*equipa nuclear*/
+.page.equipa-nuclear .hero {
+    text-align: center;
+}
+
+/*equipa comissao acomp*/
+.page.comissao-de-acompanhamento .hero {
+
+    h2 {
+        hyphens: auto;
+        font-size: clamp(1.875rem, 1.1023rem + 3.8636vw, 4rem);
+        margin-inline: auto;
+    }
+
+    p {
+        width: min(100% - 50px, 39ch);
+        hyphens: auto;
+        text-wrap: balance;
+        text-align: center;
+    }
+}

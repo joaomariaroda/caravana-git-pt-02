@@ -1,0 +1,32 @@
+
+        .weebly2021.pt .hero > img {
+            width: 300px;
+            border: 1px solid black;
+            padding: 1rem;
+        }
+
+        a.ods {
+            padding: 1rem 5rem;
+            border: 3px solid black;
+            border-radius: 62px;
+            margin-block: 3rem;
+            display: block;
+            text-align: center;
+            width: max-content;
+
+        }
+
+        .wrapper.ods {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 1rem;
+            margin-inline: 3rem;
+        }
+
+        .wrapper.ods.non-related {
+            margin-block: 15rem;
+        }
+
+        .wrapper.ods img {
+            width: 100%;
+        }

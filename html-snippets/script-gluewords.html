@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        const glueWords = [
+            'a', 'o', 'e',
+            'à', 'às', 'o', 'é', 'és',
+            'os', 'as',
+            'um', 'uma', 'uns', 'umas',
+            'de', 'do', 'da', 'dos', 'das',
+            'em', 'no', 'na', 'nos', 'nas',
+            'ao', 'aos',
+            'por', 'pelo', 'pela', 'pelos', 'pelas',
+            'para'
+        ];
+
+        const re = new RegExp(
+            '(^|\\s)(' + glueWords.join('|') + ')(\\s+)',
+            'gi'
+        );
+
+        document.querySelectorAll('p').forEach(p => {
+            p.innerHTML = p.innerHTML.replace(
+                re,
+                '$1$2&nbsp;'
+            );
+        });
+    </script>
+</body>
+
+</html>

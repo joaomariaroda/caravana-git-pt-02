@@ -1,0 +1,145 @@
+:root {
+    --cor_complementar-01: #c4197a;
+    --cor-esbatida-01: #ea6f3f;
+}
+
+body {
+    background-color: var(--cor_brancoSujo);
+}
+
+.main {
+    :is(h2, h3) {
+        text-align: center;
+        margin-block: 0;
+    }
+
+    h2 {
+        font-size: 3rem;
+        margin-block: 3rem 1rem;
+    }
+
+    h3 {
+        font-size: 2rem;
+    }
+}
+
+.wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: .25rem;
+    margin-block: 3rem;
+    margin-inline: auto;
+
+    .card {
+        display: grid;
+        grid-template-columns: 50% 50%;
+        grid-template-rows: min-content;
+        grid-auto-rows: max-content;
+        border: 2px solid black;
+        padding: 1rem;
+        container-type: inline-size;
+        padding-bottom: 1.5rem;
+
+        * {
+            font-size: 1rem;
+            grid-column: 1 / -1;
+            text-align: left;
+            padding-left: 0;
+        }
+
+        *:not(img, .video, h2) {
+            margin-block: 0;
+            padding-block: 0;
+        }
+
+        img {
+            width: min(50%, 170px);
+            margin-block: 1rem 1.5rem;
+            border: 2px solid black;
+            border-radius: 50%;
+            aspect-ratio: 1/1;
+            object-fit: cover;
+        }
+
+        :is(.audio, .video) {
+            color: inherit;
+            grid-row: 1;
+            display: inline-block;
+            text-transform: uppercase;
+            letter-spacing: 0.01rem;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+
+            &:hover {
+                color: var(--cor_complementar-01);
+            }
+        }
+
+        .video {
+            margin-left: auto;
+        }
+
+        .audio {
+            margin-right: auto;
+        }
+
+        .date {
+            color: var(--cor_complementar-01);
+        }
+
+        h2 {
+            font-size: clamp(1.25rem, 0.4688rem + 3.9063cqi, 2.8125rem);
+            text-wrap: balance;
+            margin-block: 0.25rem .25rem;
+        }
+
+        .description {
+            font-size: clamp(1rem, 0.8125rem + 0.9375cqi, 1.375rem);
+            text-wrap: balance;
+            max-width: revert;
+
+            em {
+                font-size: inherit;
+            }
+        }
+
+        .label {
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: black;
+            margin-block: .7rem .2rem;
+            font-size: 94%;
+            font-weight: bold;
+        }
+
+        .guests.name {
+            color: #cb4713;
+            text-wrap: balance;
+        }
+
+        .guest.filiation {
+            color: var(--cor-esbatida-01);
+            text-wrap: balance;
+        }
+    }
+}
+
+
+
+
+
+.wrapper .card :is(h2>span, h2>em, p>span, p a) {
+    font-size: inherit;
+}
+
+.wrapper .card .description :is(p a, p span) {
+    font-size: 100%;
+}
+
+.wrapper .card :is(h2 .acronym, .description .acronym, .filiation .acronym) {
+    color: inherit;
+}
+
+.hero p span {
+    color: inherit;
+}

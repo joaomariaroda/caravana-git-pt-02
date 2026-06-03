@@ -1,0 +1,82 @@
+.main {
+	margin-bottom: 4rem;
+}
+
+.texto-no-final {
+	h2 {
+		text-align: center;
+		margin-block: 2rem 2rem;
+		font-size: var(--fs-page-h2);
+	}
+
+	.wrapper.eventos.dap {
+		display: flex;
+		flex-wrap: wrap;
+		list-style: none;
+		margin-inline: auto;
+		justify-content: center;
+		gap: 1rem;
+
+		li {
+			border: 2px solid var(--cor-eventos-01);
+			background-color: var(--cor-eventos-01-200);
+			border-radius: 5px;
+			padding: .75rem;
+			flex: 1 1 230px;
+			max-width: 220px;
+			aspect-ratio: 1/1;
+
+			p {
+				font-size: 1.25rem;
+				text-wrap: balance;
+
+			}
+
+			.date {
+				color: var(--cor-eventos-01-700);
+			}
+
+			.date~p {
+				font-size: 1rem;
+				color: var(--cor-eventos-01);
+			}
+
+			.legume-fruta {
+				display: none;
+			}
+
+			.local {
+				margin-block: .5rem;
+			}
+
+			.year {
+				display: block;
+				/* margin-bottom: 0rem; */
+			}
+
+			.local {
+				font-size: 95%;
+			}
+
+			p>a {
+				color: inherit;
+
+				&:hover {
+					color: var(--cor-eventos-01-700);
+				}
+			}
+
+			.extra {
+				line-height: 1.1;
+			}
+
+			.extra:has(+ .extra) {
+				margin-bottom: .5rem;
+			}
+		}
+	}
+}
+
+/* .wrapper:first-of-type {
+	display: none;
+} */

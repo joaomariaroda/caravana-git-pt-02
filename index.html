@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sobre</title>
+    <link rel="stylesheet" href="/_css/geral.css">
+    <link rel="stylesheet" href="/_css/sobre.css">
+    <script>document.addEventListener("DOMContentLoaded", function () { let e = document.getElementsByTagName("include"); for (var t = 0; t < e.length; t++) { let a = e[t]; n(e[t].attributes.src.value, function (e) { a.insertAdjacentHTML("afterend", e), a.remove() }) } function n(e, t) { fetch(e).then(e => e.text()).then(e => t(e)) } });</script>
+</head>
+
+<body>
+    <include src="/html-snippets/top-nav.html"></include>
+    <!-- <include src="/html-snippets/top-menu-bar.html"></include> -->
+    <div class="pt page sobre">
+        <div class="hero">
+            <img src="/_img/pages-icons/icon-cesto.png" alt="" />
+            <h2>Sobre</h2>
+            <p>O grupo de investigação
+                <a href="https://mitesquad.weebly.com/" target="_blank"><span class="acronym">MITE2</span></a>,
+                da Profª. Sara Magalhães, iniciou a Caravana Agroecológica para
+                aproximar produtores, consumidores e investigadores, através <span class="nowrap">da
+                    agroecologia.</span>
+            </p>
+        </div>
+
+        <div class="main">
+            <section class="principles">
+                <h2>Princípios</h2>
+                <div class="wrapper principles">
+                    <div class="card">
+                        <img src="/_img/various-01/bola-laranja.png" alt="">
+                        <h2>União</h2>
+                        <p>Agregar em comunidade os produtores que se sentem isolados.</p>
+                    </div>
+                    <div class="card">
+                        <img src="/_img/various-01/bola-laranja.png" alt="">
+                        <h2>Transversalidade</h2>
+                        <p>Envolver agricul&shy;tores, consu&shy;midores, inves&shy;tiga&shy;dores, insti&shy;tuições e
+                            movi&shy;mentos
+                            sociais.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <img src="/_img/various-01/bola-laranja.png" alt="">
+                        <h2>Participação<br>Colectiva</h2>
+                        <p>Co-construir conhecimento plural e inclusivo.</p>
+                    </div>
+                    <div class="card">
+                        <img src="/_img/various-01/bola-laranja.png" alt="">
+                        <h2>Soberania<br>Alimentar</h2>
+                        <p>A cada comunidade o direito de definir o seu sistema alimentar. </p>
+                    </div>
+                    <div class="card">
+                        <img src="/_img/various-01/bola-laranja.png" alt="">
+                        <h2>Respeito<br>pelo Outro</h2>
+                        <p>Reconhecer a diversidade de conhecimento e culturas.</p>
+                    </div>
+                    <div class="card">
+                        <img src="/_img/various-01/bola-laranja.png" alt="">
+                        <h2>Respeito<br>pela Natureza</h2>
+                        <p>Regenerar, conservar e proteger os recursos naturais.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="objectives">
+                <h2>Objetivos</h2>
+                <div class="wrapper objectives">
+                    <div class="card">
+                        <img src="/_img/various-01/bola-azul.png" alt="">
+                        <h2>Fundamentar</h2>
+                        <p>Estabelecer o conceito de agroecologia.</p>
+                    </div>
+                    <div class="card">
+                        <img src="/_img/various-01/bola-azul.png" alt="">
+                        <h2>Conhecer</h2>
+                        <p>Acompanhar e estudar experiências agroecológicas.</p>
+                    </div>
+                    <div class="card">
+                        <img src="/_img/various-01/bola-azul.png" alt="">
+                        <h2>Partilhar</h2>
+                        <p>Co-construir e difundir boas práticas agroecológicas.</p>
+                    </div>
+                    <div class="card">
+                        <img src="/_img/various-01/bola-azul.png" alt="">
+                        <h2>Fortalecer</h2>
+                        <p>Promover resiliência entre redes e comunidades.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    <include src="/html-snippets/footer.html"></include>
+    <script>
+        const glueWords = [
+            'a', 'o', 'e',
+            'à', 'às', 'o', 'é', 'és',
+            'os', 'as',
+            'um', 'uma', 'uns', 'umas',
+            'de', 'do', 'da', 'dos', 'das',
+            'em', 'no', 'na', 'nos', 'nas',
+            'ao', 'aos',
+            'por', 'pelo', 'pela', 'pelos', 'pelas',
+            'para'
+        ];
+
+        const re = new RegExp(
+            '(^|\\s)(' + glueWords.join('|') + ')(\\s+)',
+            'gi'
+        );
+
+        document.querySelectorAll('p').forEach(p => {
+            p.innerHTML = p.innerHTML.replace(
+                re,
+                '$1$2&nbsp;'
+            );
+        });
+    </script>
+</body>
+
+</html>

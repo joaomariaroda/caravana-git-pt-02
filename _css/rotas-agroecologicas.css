@@ -1,0 +1,215 @@
+:root {
+	--cor-rota-litoral: #228fbe;
+	--cor-rota-centro: #4e9f7d;
+	--cor-rota-interior: #6c709d;
+	--cor-rota-sul: #c26f4f;
+	--cor-municipios: #3a0b2a;
+}
+
+/*hero*/
+.hero {
+	img {
+		width: min(80%, 250px);
+	}
+
+	h2 {
+		font-size: clamp(2.125rem, 1.4432rem + 3.4091vw, 4rem);
+		text-wrap: revert;
+	}
+}
+
+/*main , intro */
+.main {
+	.intro {
+		>p:first-child {
+			margin-bottom: 2rem;
+		}
+	}
+
+	.wrapper.imagens {
+		margin-block: 3rem;
+	}
+
+}
+
+/*possiveis rotas / rotas*/
+.possiveis-rotas {
+	text-align: center;
+
+	h2 {
+		font-size: 64px;
+		margin-block: 6rem 0rem;
+	}
+
+	h3 {
+		font-size: 25px;
+		color: grey;
+		text-transform: uppercase;
+		letter-spacing: 0.07rem;
+		margin-block: 0 6rem;
+
+	}
+}
+
+.wrapper.rotas {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	grid-template-rows: repeat(5, auto);
+	gap: 1rem;
+	width: min(90%, 600px);
+	margin-inline: auto;
+
+	img {
+		width: min(70%, 16rem);
+		grid-row: span 4;
+		align-self: center;
+		object-fit: contain;
+	}
+
+	.card {
+		grid-column: 2/-1;
+		border-radius: 5px;
+		padding-block: 1rem 1.5rem;
+		color: var(--cor-brancoSujo);
+
+		.label {
+			font-size: 16px;
+			text-transform: uppercase;
+			letter-spacing: 0.02em;
+			margin-block: .5rem 0.2rem;
+		}
+
+		.name {
+			margin-block: 0 .75rem;
+		}
+
+		ul {
+			list-style: none;
+			font-size: 20px;
+		}
+	}
+
+	.card.litoral {
+		background-color: var(--cor-rota-litoral);
+
+		ul {
+			color: hsl(from var(--cor-rota-litoral)h s 15);
+		}
+	}
+
+	.card.centro {
+		background-color: var(--cor-rota-centro);
+
+		ul {
+			color: hsl(from var(--cor-rota-centro)h s 19);
+		}
+	}
+
+
+	.card.interior {
+		background-color: var(--cor-rota-interior);
+
+		ul {
+			color: hsl(from var(--cor-rota-interior)h s 11);
+		}
+	}
+
+	.card.sul {
+		background-color: var(--cor-rota-sul);
+
+		ul {
+			color: hsl(from var(--cor-rota-sul)h s 25);
+		}
+	}
+}
+
+/*possiveis rotas*/
+@media(max-width:620px) {
+
+	.possiveis-rotas {
+		h2 {
+			margin-block: 6rem 0;
+		}
+
+		h3 {
+			margin-block: 0 4rem;
+		}
+	}
+
+	.wrapper.rotas {
+
+		grid-template-columns: 1fr;
+
+		img {
+			grid-column: 1/-1;
+			margin-block: 2rem 5rem;
+		}
+
+		.card {
+			grid-column: 1/-1;
+
+		}
+	}
+}
+
+
+/*municipios*/
+.municipios {
+	h2 {
+		font-size: 48px;
+		text-align: center;
+		margin-block: 6rem 4rem;
+	}
+
+	.wrapper {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(90%, 300px), 1fr));
+		gap: 1rem;
+		margin-block: 2rem;
+
+		.card {
+			background-color: var(--cor-municipios);
+			padding: .5rem 1rem 3rem;
+			color: var(--cor-brancoSujo);
+			border-radius: 5px;
+			container-type: inline-size;
+
+
+			img {
+				width: min(63%, 175px);
+				border: 3px solid var(--cor-brancoSujo);
+				border-radius: 50%;
+				margin: 1rem auto 1.5rem;
+			}
+
+
+			.name {
+				font-size: clamp(28px, 7cqi, 45px);
+				text-align: center;
+
+			}
+
+			.route {
+				font-size: 5cqi;
+				margin-block: .5rem 2rem;
+				text-transform: uppercase;
+				letter-spacing: 0.03em;
+				text-align: center;
+			}
+
+			.description {
+				font-size: clamp(15px, 6cqi, 20px);
+				margin-bottom: .5rem;
+			}
+
+			a {
+				font-size: clamp(17px, 5cqi, 20px);
+				color: var(--cor-brancoSujo);
+
+				&:hover {
+					color: #61f0c8;
+				}
+			}
+		}
+	}
+}

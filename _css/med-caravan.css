@@ -1,0 +1,129 @@
+.hero {
+	img {
+		width: min(75%, 300px);
+		margin-block: 0 2rem;
+		padding: .5rem;
+	}
+
+	h2 {
+		margin-block: 0 clamp(1rem, 0.6364rem + 1.8182vw, 2rem);
+		padding-inline: 1rem;
+		line-height: 1;
+	}
+
+	h3 {
+		padding-inline: 2rem;
+	}
+}
+
+.main {
+	display: block;
+	padding-top: 3rem;
+
+	* {
+		margin-inline: auto;
+	}
+}
+
+hr {
+	display: none;
+}
+
+
+/**/
+
+.main {
+	padding-bottom: 3rem;
+
+	:is(p, h2) {
+		font-size: 20px;
+		margin: 0;
+		padding: 0;
+	}
+
+
+	.intro {
+		margin-block: 2rem;
+		background-color: lightblue;
+	}
+
+	div.partners {
+		margin-block: 2rem;
+		background-color: lightblue;
+	}
+
+	div.funding {
+		margin-block: 2rem;
+		background-color: lightblue;
+	}
+
+	div.objectives {
+		margin-block: 2rem;
+		background-color: lightblue;
+
+		h2 {
+			margin-block: 1rem;
+			font-size: 25px;
+		}
+	}
+
+	div.target-audience {
+		margin-block: 2rem;
+		background-color: lightblue;
+
+		h2 {
+			font-size: 35px;
+			margin-bottom: 2rem
+		}
+
+		ul {
+			li {
+				list-style: none;
+				margin: 0 0 1rem 0;
+				padding: 0;
+
+				h2 {
+					margin-bottom: .25rem;
+					font-size: 27px;
+				}
+			}
+		}
+	}
+
+	div.outputs {
+		margin-block: 2rem;
+		background-color: lightblue;
+
+		h2 {
+			font-size: 35px;
+			margin-bottom: 2rem
+		}
+
+		ul {
+			li {
+				list-style: none;
+				margin: 0 0 1rem 0;
+				padding: 0;
+
+				h2 {
+					margin-bottom: .25rem;
+					font-size: 27px;
+				}
+			}
+		}
+	}
+}
+
+.main>div {
+	padding: 2rem 1rem;
+}
+
+.partners {
+	.wrapper {
+		padding-bottom: 1rem;
+
+		.card {
+			margin-block: .5rem;
+		}
+	}
+}

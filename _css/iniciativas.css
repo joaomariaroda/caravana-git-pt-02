@@ -1,0 +1,126 @@
+:root {
+	--cor-eventos-01: #c0470c;
+	--cor-eventos-01-200: #f4e6bf;
+	--cor-eventos-01-700: #680d4d;
+}
+
+/*menu e erc*/
+:is(.page.iniciativas-erc, .page.iniciativas-menu) .hero {
+	background-color: var(--cor-brancoSujo);
+	background-color: var(--cor-laranja-01);
+
+	img {
+		background-color: var(--cor-brancoSujo);
+		padding: 1.5rem;
+		width: min(80%, 230px);
+		border-radius: 50%;
+		border: .4rem solid #92380b;
+		margin-block: .5rem 2.5rem;
+		aspect-ratio: 1/1;
+		object-fit: contain;
+	}
+
+	p {
+		color: var(--cor-brancoSujo);
+		width: min(100% - 30px, 45ch);
+		text-align: center;
+		padding-inline: .5rem;
+		hyphens: auto;
+	}
+
+	:is(a>span, a) {
+		color: var(--cor-brancoSujo);
+
+		&:hover {
+			color: #4b1006;
+			text-decoration: revert;
+			text-decoration-thickness: 2px;
+			text-underline-offset: 3px;
+		}
+	}
+}
+
+:is(.page.iniciativas-erc, .page.iniciativas-menu) .main {
+	text-align: center;
+	margin-block: 0px clamp(0rem, -2.0455rem + 10.2273vw, 5.625rem);
+
+	>h2 {
+		font-size: clamp(2.8125rem, 2.4716rem + 1.7045vw, 3.75rem);
+		margin-block: 2rem;
+	}
+
+	.wrapper {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 1rem;
+
+		.card {
+			border: 2px solid;
+			border-radius: 5px;
+			padding: 2rem 1rem 3rem;
+			width: min(100%, 40ch);
+
+			a {
+				text-decoration: none;
+				color: black;
+			}
+
+			&:hover,
+			&:hover * {
+				border-color: var(--cor-laranja-01);
+				color: var(--cor-laranja-01);
+			}
+
+			h2 {
+				font-size: 2.1rem;
+				margin-block: 0 1rem;
+				line-height: 1.1;
+			}
+
+			.description {
+				font-size: 1.3rem;
+			}
+		}
+
+		.card.desenho {
+			border: 0;
+			justify-content: center;
+			align-content: center;
+
+			img {
+				width: 30px;
+				object-fit: contain;
+			}
+		}
+	}
+}
+
+@media(max-width:7) {
+	:is(.page.iniciativas-erc, .page.iniciativas-menu) .main {
+		margin-bottom: 0px;
+	}
+}
+
+/*geral*/
+
+.hero {
+	p {
+		hyphens: auto;
+	}
+}
+
+.main {
+	padding-block: 3rem 3rem;
+
+	.wrapper {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(90%, 400px), 1fr));
+		gap: 1rem;
+		margin-block: 2rem;
+
+		img {
+			width: 100%;
+		}
+	}
+}

@@ -1,0 +1,165 @@
+/*parceiros geral*/
+.main {
+    text-align: center;
+    width: min(100% - 40px, 100ch);
+    margin-inline: auto;
+    padding-block: 0 clamp(5rem, 3.9773rem + 5.1136vw, 7.8125rem);
+}
+
+/*especificos*/
+.page.produtores .main {
+    ul {
+        width: min(100%, 75ch);
+        margin-inline: auto;
+    }
+}
+
+.page.municipios .main ul {
+    width: min(100%, 60ch);
+    margin-inline: auto;
+}
+
+.main>a:first-of-type {
+    display: inline-block;
+    width: min(90%, 200px);
+    margin-block: clamp(1.25rem, -0.1136rem + 6.8182vw, 5rem) clamp(2.5rem, 1.25rem + 6.25vw, 5.9375rem);
+}
+
+.main>a:first-of-type img {
+    display: block;
+    max-width: 100%;
+    width: revert;
+    margin-inline: revert;
+}
+
+.main ul {
+    list-style: none;
+    text-align: left;
+    max-width: revert;
+    width: revert;
+
+    li {
+        max-width: revert;
+
+        a {
+            color: black;
+            text-decoration: none;
+            font-size: clamp(1.25rem, 1.0227rem + 1.1364vw, 1.875rem);
+        }
+    }
+
+    .local {
+        color: var(--cor-laranja-01);
+    }
+
+    a:hover :is(.name, .local, .group-ages) {
+        color: var(--cor-parceiros-link-hover);
+    }
+}
+
+/*escolas e proj sociais*/
+.page.escolas-e-projetos-sociais .main ul {
+    width: min(100%, 75ch);
+    margin-inline: auto;
+
+    li {
+        margin-bottom: 1.5rem;
+        font-size: clamp(1.5rem, 1.2727rem + 1.1364vw, 2.125rem);
+        line-height: 1.1;
+
+        >* {
+            display: inline-block;
+        }
+
+        .name {
+            display: block;
+            font-size: 100%;
+        }
+
+        .group-ages {
+            color: var(--cor-laranja-01);
+        }
+
+        .group-ages::after {
+            content: " —";
+        }
+
+        :is(.group-ages, .local) {
+            display: inline-block;
+            font-size: 85%;
+        }
+
+        a {
+            font-size: inherit;
+        }
+
+        a:hover :is(.name, .local, .group-ages) {
+            color: var(--cor-parceiros-link-hover);
+        }
+    }
+}
+
+/*@ media / produtores */
+@media(max-width:600px) {
+    .page.produtores .main ul {
+        padding-left: clamp(0rem, -6.0714rem + 30.3571vw, 5.3125rem);
+
+        span:nth-child(2) {
+            display: block;
+            font-size: 95%;
+            margin-bottom: .5rem;
+        }
+    }
+}
+
+/*@ media / municipios */
+@media(max-width:495px) {
+    .page.municipios .main ul {
+        padding-left: clamp(0rem, -2.1591rem + 10.7955vw, 5.9375rem);
+        padding-left: clamp(0rem, -10.8571rem + 54.2857vw, 5.9375rem);
+
+        span:nth-child(2) {
+            display: block;
+            font-size: 95%;
+            margin-bottom: .5rem;
+        }
+
+        .name .nowrap {
+            display: block;
+        }
+    }
+}
+
+/*@ media / escolas */
+@media(max-width:650px) {
+    .page.page.escolas-e-projetos-sociais .main {
+        ul {
+            padding-left: clamp(0rem, -5.1515rem + 25.7576vw, 5.3125rem);
+
+            li {
+                line-height: 1.3;
+
+                :is(.group-ages, .local) {
+                    display: block;
+                }
+
+                .group-ages::after {
+                    content: "";
+                }
+
+                .name .nowrap {
+                    display: block;
+                    line-height: 1.1;
+                }
+            }
+
+
+        }
+    }
+}
+
+/**/
+.page.produtores li .name,
+.page.municipios li .local {
+    margin-right: 1rem;
+}
